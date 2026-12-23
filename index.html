@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QR Code Generator Kit — Created by Muhammad Ilyas</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>QR Code Generator Kit</h1><p>Create QR codes for links, Wi-Fi, contact cards and text — free, offline, in your browser. Download as PNG.</p></header><main><div class="card"><label>Type</label><select id="type"><option value="url">URL / Text</option><option value="wifi">Wi-Fi</option><option value="vcard">Contact card</option></select>
+<div id="fields"></div>
+<div class="grid"><div><label>Size (px)</label><select id="size"><option>256</option><option selected>384</option><option>512</option></select></div>
+<div><label>Error correction</label><select id="ecc"><option>L</option><option selected>M</option><option>Q</option><option>H</option></select></div></div>
+<button onclick="make()">Generate QR</button><button class="ghost" onclick="download()">Download PNG</button>
+<div class="item" style="text-align:center"><canvas id="cv" width="384" height="384" style="background:#fff;max-width:100%"></canvas><p id="payload"></p></div></div></main><footer><p>Created by Muhammad Ilyas · <a href="https://zkshajj.com" target="_blank" rel="noopener">ZKS Hajj</a> · <a href="https://zkshajj.com/portal/" target="_blank" rel="noopener">ZKS ERP portal</a> · <a href="https://wexara.io" target="_blank" rel="noopener">Wexara</a> · <a href="https://leads.wexara.io" target="_blank" rel="noopener">Wexara Leads</a></p></footer><script src="qrcode-lib.js"></script><script src="app.js"></script></body></html>
