@@ -2,13 +2,14 @@
 
 Create QR codes for links, Wi-Fi, contact cards and text — free, offline, in your browser. Download as PNG.
 
-> Created by **Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
+> **Created by Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
 
 ## Features
 
 - QR for URL, text, Wi-Fi and vCard contact
 - Size and error-correction options
 - Download PNG, works fully offline
+- Email, SMS and Location QR payloads — build and load into the generator in one click
 - No server, no sign-up, no installation — open `index.html` and it works, even offline.
 - Mobile friendly. Your data stays in your own browser.
 
@@ -36,4 +37,4 @@ MIT — free to use, copy and modify. See [LICENSE](LICENSE).
 
 ---
 
-Created by **Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
+**Created by Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
